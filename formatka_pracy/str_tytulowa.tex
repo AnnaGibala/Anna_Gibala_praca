@@ -1,0 +1,122 @@
+\documentclass[a4paper,twoside,11pt]{mwrep}
+\usepackage[utf8]{inputenc}
+\usepackage{polski}
+\usepackage{graphicx}
+% pakiety matematyczne
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{amssymb}
+\usepackage[scaled]{berasans}
+\renewcommand*\familydefault{\sfdefault}  %% Only if the base font of the document is to be sans serif
+\usepackage[T1]{fontenc}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Ustawienia wymiarów strony
+\usepackage{geometry}
+ \geometry{
+    paper=a4paper,
+    inner=30mm,         % Inner margin
+    outer=20mm,         % Outer margin
+    %bindingoffset=10mm, % Binding offset
+    nohead,
+    top=20mm,           % Top margin
+    bottom=25mm,        % Bottom margin
+    }
+%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% komenda dodająca pustą stronę
+\newcommand\blankpage{%
+    \null
+    \thispagestyle{empty}%
+    \addtocounter{page}{-1}%
+    \newpage}
+%%%%%%%%%%%%%%%%%%%%%%%%%%
+% wprowadzenie środowisk dla twierdzeń, lematów, definicji i wnisoków
+% Uwaga: można zastosować własne nazwy w miejsce thm, lem, defn i rem
+\theoremstyle{plain} \newtheorem{thm}{Twierdzenie}
+\theoremstyle{plain} \newtheorem{lem}{Lemat}
+\theoremstyle{definition} \newtheorem{defn}{Definicja}
+\theoremstyle{remark} \newtheorem*{rem}{Wniosek}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+% Strona tytułowa
+ \begin{titlepage}
+ \thispagestyle{empty}
+ \vspace*{3ex}
+
+\hspace{-1.3em}\parbox{0.15\textwidth}{\includegraphics[height=0.11\textwidth]{logoPK.png}}\hspace{-0.9em}
+\parbox[c]{0.7\textwidth}
+{\centering
+\Large
+ POLITECHNIKA KRAKOWSKA\\
+\large im. Tadeusza Kościuszki
+
+\smallskip
+
+\large\scshape
+ \scshape WYDZIAŁ INFORMATYKI I TELEKOMUNIKACJI}\hspace{1.2em}
+ \parbox{0.2\textwidth}{\includegraphics[width=0.11\textwidth]{logoIT.png}}\hspace{0.15em}
+\parbox[c]{0.15\textwidth}
+
+\vspace{2ex}
+
+ \vspace{0.13\textheight}
+ % Wpisać imię i nazwisko oraz numer albumu
+ \center{\bfseries Imię Nazwisko}
+ \smallskip
+ \center{numer albumu: numer}
+
+\vspace*{3ex}
+
+ \center{\LARGE\bfseries Tytuł pracy w języku polskim}
+
+ \smallskip
+
+ \center{\LARGE\bfseries Tytuł pracy w języku angielskim}
+
+ \bigskip
+
+ \center{praca licencjacka/magisterska\\
+ na kierunku \scshape Matematyka}
+
+\vspace{0.18\textheight}
+
+
+\hspace{0.4\textwidth} \parbox{0.5\textwidth}{Praca przygotowana pod
+kierunkiem:
+\\
+% Wpisać tytuł/stopień oraz imię i nazwisko promotora
+\bfseries tytuł/stopień imię i nazwisko promotora}
+
+\vspace{0.03\textheight}
+
+\hspace{0.4\textwidth} \parbox{0.5\textwidth}{Recenzent pracy:
+\\
+% Wpisać tytuł/stopień oraz imię i nazwisko promotora
+\bfseries tytuł/stopień imię i nazwisko recenzenta}
+
+%\vspace{0.03\textheight}
+\vspace{0.1\textheight}
+ % wpisać rok
+ \center{Kraków rok}
+ \end{titlepage}
+\newpage
+\blankpage
+
+
+% Spis treści
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+% Poniższą komendę należy usunąć, jeżeli spis treści zajmuje parzyście wiele
+% stron
+\blankpage
+
+% Początek pracy
+\pagenumbering{arabic}
+ \chapter*{Wstęp}
+\setcounter{page}{1}
+ Głównym celem pracy jest \ldots
+ \par
+ \end{document}

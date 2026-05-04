@@ -1,0 +1,20 @@
+\contentsline {chapter}{\numberline {1\relax .\enspace }Wstęp}{1}{}%
+\contentsline {chapter}{\numberline {2\relax .\enspace }Rodzaje zaburzeń genetycznych}{2}{}%
+\contentsline {section}{\numberline {2.1\relax .\enspace }Zaburzenia mitochondrialne}{2}{}%
+\contentsline {section}{\numberline {2.2\relax .\enspace }Zaburzenia wieloczynnikowe}{2}{}%
+\contentsline {section}{\numberline {2.3\relax .\enspace }Zaburzenia jednogenowe}{2}{}%
+\contentsline {chapter}{\numberline {3\relax .\enspace }Dane uczące}{3}{}%
+\contentsline {section}{\numberline {3.1\relax .\enspace }Pacjenci}{4}{}%
+\contentsline {section}{\numberline {3.2\relax .\enspace }Zaburzenia}{5}{}%
+\contentsline {section}{\numberline {3.3\relax .\enspace }Zależności cech i symptomów}{7}{}%
+\contentsline {chapter}{\numberline {4\relax .\enspace }Dane testowe}{11}{}%
+\contentsline {section}{\numberline {4.1\relax .\enspace }Pacjenci}{11}{}%
+\contentsline {section}{\numberline {4.2\relax .\enspace }Zaburzenia u rodziców}{12}{}%
+\contentsline {chapter}{\numberline {5\relax .\enspace }Predykcja}{14}{}%
+\contentsline {section}{\numberline {5.1\relax .\enspace }Regresja logistyczna}{14}{}%
+\contentsline {section}{\numberline {5.2\relax .\enspace }Random Forest}{15}{}%
+\contentsline {section}{\numberline {5.3\relax .\enspace }MLP}{17}{}%
+\contentsline {section}{\numberline {5.4\relax .\enspace }Porównanie wyników}{18}{}%
+\contentsline {chapter}{\numberline {6\relax .\enspace }Podsumowanie}{21}{}%
+\contentsline {chapter}{Załączniki}{22}{}%
+\contentsline {chapter}{Bibliografia}{23}{}%
