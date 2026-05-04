@@ -1,2 +1,0 @@
-\contentsline {chapter}{Wstęp}{1}{}%
-\contentsline {chapter}{Bibliografia}{10}{}%
